@@ -3,133 +3,244 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Dhanusha M - Portfolio</title>
+  <title>Dhanusha M | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/> 
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- 🔥 Background Video -->
-  <video autoplay muted loop playsinline class="bg-video">
-    <source src="assets/motion.mp4" type="video/mp4" />
-    Your browser does not support HTML5 video.
-  </video>
+<!-- 🔥 Background Video -->
+<video autoplay muted loop playsinline class="bg-video">
+  <source src="assets/motion.mp4" type="video/mp4" />
+</video>
 
-  <!-- 🌟 Home Section -->
-  <section class="home" id="home">
-    <img src="assets/profile.jpg" alt="Profile" class="profile-img" />
-    <h1>Hello, I'm <span>Dhanusha M</span></h1>
-    <p class="about-text">
-      Final-year Electronics and Communication Engineering student passionate about coding, IoT, VLSI, and web development.
-    </p>
+<!-- 🔷 Home Section -->
+<section class="container text-center py-5" id="home">
+  <img src="assets/profile.jpg" class="profile-img" />
+  <h1>Hello, I'm <span>Dhanusha M</span></h1>
+  <p>ECE final-year student passionate about Web Development, Python, Java, Mysql, VLSI & DevOps.</p>
+ <!-- 🌐 Social Links -->
+  <div class="social-links mt-3">
+    <a href="https://www.linkedin.com/in/dhanusha-m" target="_blank">
+      <img src="https://img.icons8.com/ios-filled/30/0a66c2/linkedin.png" alt="LinkedIn"/>
+    </a>
+    <a href="https://github.com/DhanushaM" target="_blank" class="ms-3">
+      <img src="https://img.icons8.com/ios-glyphs/30/000000/github.png" alt="GitHub"/>
+    </a>
+  </div>
 
-    <div class="icon-container">
-      <div class="icon-card" onclick="showSection('resume')">
-        <img src="https://img.icons8.com/ios-filled/50/ffffff/resume.png"/>
-        <p>Resume</p>
-      </div>
-      <div class="icon-card" onclick="showSection('portfolio')">
-        <img src="assets/portfolio-icon.jpg" />
-        <p>Portfolio</p>
-      </div>
-      <div class="icon-card" onclick="showSection('contact')">
-        <img src="https://img.icons8.com/ios-filled/50/ffffff/contact-card.png"/>
-        <p>Contact</p>
+  <div class="icon-container mt-4">
+    <div class="icon-card" onclick="showSection('resume')">
+      <img src="assets/resume-icon.jpg" />
+      <p>Resume</p>
+    </div>
+    <div class="icon-card" onclick="showSection('portfolio')">
+      <img src="assets/portfolio-icon.jpg" />
+      <p>Portfolio</p>
+    </div>
+    <div class="icon-card" onclick="showSection('about')">
+      <img src="https://img.icons8.com/ios-filled/50/000000/info.png"/>
+      <p>About</p>
+    </div>
+    <div class="icon-card" onclick="showSection('contact')">
+      <img src="https://img.icons8.com/ios-filled/50/000000/secured-letter.png"/>
+      <p>Contact</p>
+    </div>
+  </div>
+</section>
+
+<!-- 🔹 Resume Section -->
+<section class="popup-section" id="resume">
+  <span class="close-btn" onclick="hideSections()">×</span>
+  <h2 class="text-center">Education</h2>
+  <ul class="list-group mb-4 text-start">
+    <li class="list-group-item">🎓 HKBK College of Engineering – B.E in ECE (2022–2026)</li>
+    <li class="list-group-item">📘 Samruddhi PU College – Intermediate (2020–2022)</li>
+    <li class="list-group-item">🏫 St. Joseph’s High School – Matriculation (2010–2020)</li>
+  </ul>
+
+  <h2 class="text-center">Skills</h2>
+  <div class="row text-center mb-4">
+    <div class="col-md-3 skill-card">Python</div>
+    <div class="col-md-3 skill-card">Java</div>
+    <div class="col-md-3 skill-card">Frontend Web Development</div>
+   <div class="col-md-3 skill-card">DevOps</div>
+    <div class="col-md-3 skill-card">Mysql</div>
+    <div class="col-md-3 skill-card">VLSI Design</div>
+    <div class="col-md-3 skill-card">MATLAB</div>
+   <div class="col-md-3 skill-card">MS Excel</div>
+  </div>
+
+  <h2 class="text-center">Certificates</h2>
+  <div class="row text-center">
+    <div class="col-md-4">
+      <img src="assets/cert1.jpg" class="img-fluid mb-2" />
+      <p>Gemini for Google Workspace</p>
+    </div>
+    <div class="col-md-4">
+      <img src="assets/cert2.jpg" class="img-fluid mb-2" />
+      <p>Internship certification program at CODINGMISSION IT SOLUTIONS</p>
+    </div>
+    <div class="col-md-4">
+      <img src="assets/cert3.jpg" class="img-fluid mb-2" />
+      <p>Java and PHP Complete Course For Java And PHP Beginners</p>
+    </div>
+     <div class="col-md-4">
+      <img src="assets/cert4.jpg" class="img-fluid mb-2" />
+      <p>Deloitte Technology Job Simulation certificate</p>
+    </div>
+    <div class="col-md-4">
+      <img src="assets/cert5.jpg" class="img-fluid mb-2" />
+      <p>Certificate for PowerBI</p>
+    </div>
+    <div class="col-md-4">
+      <img src="assets/cert6.jpg" class="img-fluid mb-2" />
+      <p>Prompt Engineering for ChatGPT</p>
+    </div>
+    <div class="col-md-4">
+      <img src="assets/cert7.jpg" class="img-fluid mb-2" />
+      <p>Java Programming for Beginners</p>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Section -->
+<section class="popup-section" id="portfolio">
+  <span class="close-btn" onclick="hideSections()">×</span>
+  <h2 class="text-center">Projects</h2>
+  <div class="row text-center">
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>MiniSo-ecommerce-website</h5>
+        <p>Developed MiniSo E-commerce Website with product catalog, cart, and order management for a seamless online shopping experience.</p>
+        <a href="https://github.com/DhanushaM/MiniSo-ecommerce-website" class="view-link" target="_blank">View Project</a>
       </div>
     </div>
-  </section>
-
-  <!-- 📄 Resume Section -->
-  <section class="popup-section" id="resume">
-    <span class="close-btn" onclick="hideSections()">×</span>
-    <h2>Education</h2>
-    <ul class="education-list">
-      <li><strong>HKBK College of Engineering</strong> – B.E in ECE (2022 - 2026)</li>
-      <li><strong>Samruddhi PU College</strong> – Pre-University (2020 - 2022)</li>
-      <li><strong>St. Joseph’s High School</strong> – SSLC (Completed in 2020)</li>
-    </ul>
-
-    <h2>Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-card">Python</div>
-      <div class="skill-card">Java</div>
-      <div class="skill-card">Web Development</div>
-      <div class="skill-card">C Programming</div>
-      <div class="skill-card">IoT</div>
-      <div class="skill-card">SQL</div>
-      <div class="skill-card">VLSI Design</div>
-      <div class="skill-card">MATLAB</div>
-      <div class="skill-card">Git & GitHub</div>
-      <div class="skill-card">MS Excel</div>
-    </div>
-
-    <h2>Certificates</h2>
-    <div class="certificate-grid">
-      <div class="certificate-card">
-        <img src="assets/cert1.jpg" alt="Certificate 1">
-        <p>Certificate in Web Development</p>
-      </div>
-      <div class="certificate-card">
-        <img src="assets/cert2.jpg" alt="Certificate 2">
-        <p>IoT Hands-on Training</p>
-      </div>
-      <div class="certificate-card">
-        <img src="assets/cert3.jpg" alt="Certificate 3">
-        <p>Python Programming Course</p>
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>CropCare-Companion</h5>
+        <p>Built a Career Connect Portal to connect students with mentors, internships, and job opportunities through an interactive platform.</p>
+        <a href="https://github.com/DhanushaM/CropCare-Companion" class="view-link" target="_blank">View Project</a>
       </div>
     </div>
-  </section>
-
-  <!-- 💼 Portfolio Section -->
-  <section class="popup-section" id="portfolio">
-    <span class="close-btn" onclick="hideSections()">×</span>
-    <h2>Projects</h2>
-    <div class="project-grid">
-      <div class="project-card glass">
-        <img src="assets/project1.jpg" alt="Project 1">
-        <h4>Smart Irrigation using IoT</h4>
-        <p>Uses sensors and automation to optimize irrigation with Raspberry Pi.</p>
-      </div>
-      <div class="project-card glass">
-        <img src="assets/project2.jpg" alt="Project 2">
-        <h4>Low Power Crypto Chip</h4>
-        <p>VLSI-based hardware for secure, low-power IoT data encryption.</p>
-      </div>
-      <div class="project-card glass">
-        <img src="assets/project3.jpg" alt="Project 3">
-        <h4>Weather App</h4>
-        <p>Real-time weather display using API with temperature, humidity, and location.</p>
-      </div>
-      <div class="project-card glass">
-        <img src="assets/project4.jpg" alt="Project 4">
-        <h4>E-commerce Platform</h4>
-        <p>Online store platform for browsing, selecting, and purchasing products.</p>
-      </div>
-      <div class="project-card glass">
-        <img src="assets/project5.jpg" alt="Project 5">
-        <h4>Rock Paper Scissors Game</h4>
-        <p>Simple Python CLI game using logic and randomization.</p>
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Weather-vite</h5>
+        <p>Real-time weather data using open weather APIs</p>
+        <a href="https://github.com/DhanushaM/Weather-vite" class="view-link" target="_blank">View Project</a>
       </div>
     </div>
-  </section>
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Ecommerce</h5>
+        <p>An online shopping platform that enables users to browse, select, and purchase products.</p>
+        <a href="https://github.com/DhanushaM/Ecommerce" class="view-link" target="_blank">View Project</a>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Hand-Gesture-Rock-Paper-Scissors-Using-Python</h5>
+        <p>A simple Python game where users play Rock, Paper, Scissors against the computer with real-time results.</p>
+        <a href="https://github.com/DhanushaM/Hand-Gesture-Rock-Paper-Scissors-Using-Python.git" class="view-link" target="_blank">View Project</a>
+      </div>
+    </div>
+     <div class="col-md-4">
+      <div class="glass-card">
+        <h5>JavaFX-Chat-App</h5>
+        <p>A secure, real-time JavaFX chat application with multi-client support, AES encryption, and rich GUI features.</p>
+        <a href="https://github.com/DhanushaM/JavaFX-Chat-App" class="view-link" target="_blank">View Project</a>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Agri Leaf Monitor</h5>
+        <p>Developed an Agri Leaf Monitoring system in Python to analyze leaf health and detect crop diseases using image processing.</p>
+        <a href="https://github.com/DhanushaM/Agri-Leaf-Monitor" class="view-link" target="_blank">View Project</a>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="glass-card">
+        <h5>springboot-vet-assistant</h5>
+        <p>Built a Spring Boot-based Vet Assistant application to manage pet records, schedule appointments, and streamline veterinary services.</p>
+        <a href="https://github.com/DhanushaM/springboot-vet-assistant" class="view-link" target="_blank">View Project</a>
+   </div>
+  </div>
+   <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Dog-awareness-app</h5>
+        <p>Created a Dog Awareness App frontend to educate users about dog breeds, care tips, and adoption resources with an engaging UI.</p>
+        <a href="https://github.com/DhanushaM/dog-awareness-app" class="view-link" target="_blank">View Project</a>
+         </div>
+  </div>
+   <div class="col-md-4">
+      <div class="glass-card">
+         <h5>career-connect-portal</h5>
+        <p>Built a Career Connect Portal to connect students with mentors, internships, and job opportunities through an interactive platform.</p>
+        <a href="https://github.com/DhanushaM/career-connect-portal" class="view-link" target="_blank">View Project</a>
+        </div>
+   <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Women-Safety-App</h5>
+        <p>Developed a Women Safety App with emergency alert, live location sharing, and quick SOS features for user protection.</p>
+        <a href="https://github.com/DhanushaM/Women-Safety-App" class="view-link" target="_blank">View Project</a>
+        </div>
+ <div class="col-md-4">
+      <div class="glass-card">
+        <h5>Resume-Builder</h5>
+        <p>Developed a Resume Builder application to generate professional resumes dynamically with customizable template.</p>
+        <a href="https://github.com/DhanushaM/Resume-Builder" class="view-link" target="_blank">View Project</a>
+         <div class="col-md-4">
+      <div class="glass-card">
+        <h5>SoulTalk</h5>
+        <p>Created SoulTalk App to enable anonymous mental health conversations, peer support, and stress-relief resource.</p>
+        <a href="https://github.com/DhanushaM/SoulTalk" class="view-link" target="_blank">View Project</a>
+</div>
+   </section>
 
-  <!-- 📞 Contact Section -->
-  <section class="popup-section" id="contact">
-    <span class="close-btn" onclick="hideSections()">×</span>
-    <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:dhanusham2601@gmail.com">dhanusham2601@gmail.com</a></p>
-    <p>Phone: +91-XXXXXXXXXX</p>
-    <p>Location: Bangalore, India</p>
-  </section>
 
-  <!-- JavaScript -->
-  <script>
-    function showSection(sectionId) {
-      document.getElementById(sectionId).style.display = 'block';
-    }
-    function hideSections() {
-      document.querySelectorAll('.popup-section').forEach(sec => sec.style.display = 'none');
-    }
-  </script>
+<!-- 🔹 About Section -->
+<section class="popup-section" id="about">
+  <span class="close-btn" onclick="hideSections()">×</span>
+  <h2 class="text-center">About Me</h2>
+  <p class="text-center">
+    I’m Dhanusha M, an enthusiastic final-year ECE student who enjoys creating, building, and solving with technology. 
+    I'm a passionate individual driven by creativity and continuous learning.
+I have a deep interest in technology, innovation, and storytelling.
+Exploring new ideas and solving problems excite me.
+My hobbies include reading, photography, and traveling.
+I enjoy spending time in nature and capturing moments through my lens.
+Music and art fuel my imagination and help me unwind.
+I'm always eager to grow, connect, and make a meaningful impact
+  </p>
+
+  <div class="text-center mt-4">
+    <p><strong>Name:</strong> Dhanusha M</p>
+    <p><strong>Email:</strong> <a href="mailto:dhanusham2601@gmail.com">dhanusham2601@gmail.com</a></p>
+  </div>
+</section>
+
+
+<!-- 🔸 Contact Section -->
+<section class="popup-section" id="contact">
+  <span class="close-btn" onclick="hideSections()">×</span>
+  <h2 class="text-center">Contact Me</h2>
+  <form class="mx-auto" style="max-width: 600px;">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- 🔹 JS Scripts -->
+<script>
+  function showSection(id) {
+    document.getElementById(id).style.display = "block";
+  }
+  function hideSections() {
+    document.querySelectorAll('.popup-section').forEach(sec => sec.style.display = 'none');
+  }
+</script>
 
 </body>
 </html>
